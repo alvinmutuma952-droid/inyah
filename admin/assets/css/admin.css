@@ -1,0 +1,466 @@
+
+/* ===========================
+   INYAH Admin Dashboard
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+}
+
+/* Sidebar */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:260px;
+    height:100vh;
+    background:#0d6efd;
+    color:#fff;
+    overflow-y:auto;
+}
+
+.sidebar-header{
+    padding:25px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.sidebar-header img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    margin-bottom:10px;
+}
+
+.sidebar-header h4{
+    margin:0;
+    font-weight:bold;
+}
+
+.sidebar-header p{
+    font-size:13px;
+    color:#d9e8ff;
+}
+
+/* Menu */
+
+.sidebar ul{
+    list-style:none;
+    padding:20px 0;
+}
+
+.sidebar ul li{
+    margin-bottom:5px;
+}
+
+.sidebar ul li a{
+    display:block;
+    color:#fff;
+    padding:14px 25px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:rgba(255,255,255,.15);
+}
+
+.sidebar ul li a.active{
+    background:#fff;
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+.sidebar i{
+    width:25px;
+}
+
+/* Main */
+
+.main{
+    margin-left:260px;
+}
+
+/* Navbar */
+
+.topbar{
+    background:#fff;
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 30px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.topbar h4{
+    margin:0;
+}
+
+.admin-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.admin-box img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* Content */
+
+.content{
+    padding:30px;
+}
+
+/* Cards */
+
+.card-box{
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   Statistics Cards
+========================== */
+
+.stat-card{
+
+    padding:25px;
+
+    border-radius:18px;
+
+    color:#fff;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.stat-card small{
+
+    font-size:15px;
+
+    opacity:.9;
+
+}
+
+.stat-card h2{
+
+    margin-top:10px;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+}
+
+.stat-card i{
+
+    opacity:.35;
+
+}
+
+.bg-blue{
+    background:#0d6efd;
+}
+
+.bg-green{
+    background:#198754;
+}
+
+.bg-warning2{
+    background:#fd7e14;
+}
+
+.bg-danger2{
+    background:#dc3545;
+}
+
+/* Tables */
+
+table{
+    width:100%;
+}
+
+table th{
+    background:#f8f9fa;
+}
+
+/* Buttons */
+
+.btn-primary{
+    background:#0d6efd;
+}/* ================================
+   Dashboard Tables
+================================ */
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.card-header{
+
+    background:white;
+
+    border-bottom:1px solid #eee;
+
+    padding:18px 25px;
+
+}
+
+.table th{
+
+    background:#f8f9fa;
+
+    font-weight:600;
+
+}
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+.badge{
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+}.table img{
+
+    border:1px solid #ddd;
+
+    transition:.3s;
+
+}
+
+.table img:hover{
+
+    transform:scale(1.08);
+
+}
+
+.btn-sm{
+
+    margin-right:4px;
+
+}/* ==========================
+   DataTables
+========================== */
+/* ==================================
+   DataTables
+================================== */
+
+.dataTables_wrapper{
+    padding-top:15px;
+}
+
+/* Show entries */
+
+.dataTables_length{
+    margin-bottom:15px;
+}
+
+.dataTables_length label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:500;
+}
+
+.dataTables_length select{
+    width:80px !important;
+    border-radius:8px !important;
+
+}
+
+.dataTables_length select{
+    width:70px !important;
+    min-width:70px;
+    display:inline-block;
+}
+/* Search */
+
+.dataTables_filter{
+    margin-bottom:15px;
+}
+
+.dataTables_filter label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.dataTables_filter input{
+    border-radius:8px !important;
+}
+
+/* Bottom section */
+
+.dataTables_info{
+    margin-top:15px;
+}
+
+.dataTables_paginate{
+    margin-top:15px;
+}
+
+/* Pagination */
+
+.page-item{
+    margin:0 4px;
+}
+
+.page-link{
+    border-radius:8px !important;
+}
+/* ===================================
+   Forms
+=================================== */
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+    padding:10px;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+label{
+
+    font-weight:600;
+
+}
+
+.card{
+
+    border-radius:18px;
+
+}
+/* ==========================
+   Mobile Sidebar
+========================== */
+
+
+/* ==========================
+   Mobile Sidebar
+========================== */
+
+.menu-toggle{
+    display:none;
+    background:none;
+    border:none;
+    font-size:26px;
+    color:#0d6efd;
+    cursor:pointer;
+    padding:0;
+}
+
+/* Mobile & Tablet */
+@media (max-width:992px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    /* Sidebar hidden by default */
+    .sidebar{
+        position:fixed;
+        top:0;
+        left:-260px !important;
+        width:260px;
+        height:100vh;
+        background:#0d6efd;
+        overflow-y:auto;
+        transition:0.3s ease;
+        z-index:9999;
+    }
+
+    /* Show sidebar when menu is clicked */
+    .sidebar.show{
+        left:0 !important;
+    }
+
+    /* Main content takes full width */
+    .main{
+        margin-left:0 !important;
+        width:100%;
+    }
+
+    /* Topbar */
+    .topbar{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        padding:0 15px;
+        height:70px;
+    }
+
+    .topbar h4{
+        font-size:20px;
+        margin:0;
+        flex:1;
+        text-align:center;
+    }
+
+    .admin-box{
+        margin-left:10px;
+    }
+
+    .admin-box strong,
+    .admin-box small{
+        display:none;
+    }
+
+    .content{
+        padding:20px 15px;
+    }
+
+    /* Tables */
+    .table-responsive{
+        overflow-x:auto;
+    }
+
+    /* Statistics */
+    .stat-card{
+        margin-bottom:20px;
+    }
+}
